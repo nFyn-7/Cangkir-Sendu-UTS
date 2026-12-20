@@ -24,7 +24,7 @@
         <a class="nav-link-kelompok-3" href="#">Services <i class="fa-solid fa-caret-down"></i></a>
         <div class="dropdown-content-kelompok-3">
             <div class="dropdown-list-kelompok-3">
-                <a href="kelompok3.php?hal=beli" class="dropdown-item-kelompok-3">
+                <a href="kelompok3.php?hal=beli" class="dropdown-item-kelompok-3 menu-beli-831">
                     Pesan Kopi
                 </a>
                 <a href="kelompok3.php?hal=reservasi" class="dropdown-item-kelompok-3">

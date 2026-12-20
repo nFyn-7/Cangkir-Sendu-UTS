@@ -29,7 +29,8 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
         <div class="row g-3">
 
             <?php if ($tampil_sidebar_kelompok_3): ?>
-                <aside class="col-md-4 col-lg-3                                                                                                                                                                                                                                     ">
+                <aside
+                    class="col-md-4 col-lg-3                                                                                                                                                                                                                                     ">
                     <div class="card-kelompok-3 sidebar-kelompok-3">
                         <h2 class="section-title-kelompok-3">Jam Operasional</h2>
                         <p class="jam-hari-kelompok-3">Setiap Hari</p>
@@ -58,7 +59,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
             <?php endif; ?>
 
             <div class="<?= $tampil_sidebar_kelompok_3 ? 'col-md-8 col-lg-9' : 'col-12' ?>">
-                <main class="main-container-kelompok-3">
+                <main class="main-container-kelompok-3" id="main-container-kelompok-3">
 
                     <?php if ($halaman_kelompok_3 === null): ?>
                         <!-- ===================== LANDING PAGE ===================== -->
@@ -69,8 +70,10 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
                                 <span>Satu Cangkir</span><span>Seribu Cerita</span>
                             </h2>
                             <div class="hero-action-kelompok-3">
-                                <a href="kelompok3.php?hal=beli" class="button-kelompok-3 button-light-kelompok-3">Pesan
-                                    Kopi</a>
+                                <a href="kelompok3.php?hal=beli"
+                                    class="button-kelompok-3 button-light-kelompok-3 menu-beli-831">
+                                    Pesan Kopi
+                                </a>
                                 <a href="kelompok3.php?hal=reservasi"
                                     class="button-kelompok-3 button-outline-light-kelompok-3">Reservasi</a>
                             </div>
@@ -225,7 +228,11 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
         </div>
     </div>
 
-    <footer> <?php include __DIR__ . '/includes/footer_kelompok_3.php'; ?> </footer>
+    <footer>
+        <?php include __DIR__ . '/includes/footer_kelompok_3.php'; ?>
+        <script type="text/javascript" src="jquery.js"></script>
+        <script src="js/ajax_831.js"></script>
+    </footer>
 </body>
 
 </html>

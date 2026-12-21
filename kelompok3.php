@@ -65,7 +65,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
                         <!-- ===================== LANDING PAGE ===================== -->
 
                         <!-- Hero -->
-                        <section class="card-kelompok-3 card-hero-kelompok-3">
+                        <section class="card-kelompok-3 card-hero-kelompok-3" id="hero">
                             <h2>
                                 <span>Satu Cangkir</span><span>Seribu Cerita</span>
                             </h2>

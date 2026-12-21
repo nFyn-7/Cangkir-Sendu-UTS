@@ -4,19 +4,19 @@
 </a>
 <!-- Bagian Navbar -->
 <nav class="nav-pills-kelompok-3">
-    <a href="kelompok3.php" class="nav-link-kelompok-3">
+    <a href="kelompok3.php#hero" class="nav-link-kelompok-3 menu-beranda-3">
         Beranda
     </a>
-    <a href="kelompok3.php#menu" class="nav-link-kelompok-3">
+    <a href="kelompok3.php#menu" class="nav-link-kelompok-3 menu-menu-3">
         Menu
     </a>
-    <a href="kelompok3.php#jam-operasional" class="nav-link-kelompok-3">
+    <a href="kelompok3.php#jam-operasional" class="nav-link-kelompok-3 menu-jam-3">
         Jam Operasional
     </a>
-    <a href="kelompok3.php#member" class="nav-link-kelompok-3">
+    <a href="kelompok3.php#member" class="nav-link-kelompok-3 menu-member-home-3">
         Member
     </a>
-    <a href="kelompok3.php?hal=gallery" class="nav-link-kelompok-3">
+    <a href="kelompok3.php?hal=gallery" class="nav-link-kelompok-3 menu-gallery-3">
         Gallery
     </a>
     <!-- Bagian Dropdown -->
@@ -30,7 +30,7 @@
                 <a href="kelompok3.php?hal=reservasi" class="dropdown-item-kelompok-3 menu-reservasi-841">
                     Reservasi
                 </a>
-                <a href="kelompok3.php?hal=member" class="dropdown-item-kelompok-3">
+                <a href="kelompok3.php?hal=member" class="dropdown-item-kelompok-3 menu-member-838">
                     Member
                 </a>
             </div>

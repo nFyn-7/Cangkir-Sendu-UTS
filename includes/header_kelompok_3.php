@@ -27,7 +27,7 @@
                 <a href="kelompok3.php?hal=beli" class="dropdown-item-kelompok-3 menu-beli-831">
                     Pesan Kopi
                 </a>
-                <a href="kelompok3.php?hal=reservasi" class="dropdown-item-kelompok-3">
+                <a href="kelompok3.php?hal=reservasi" class="dropdown-item-kelompok-3 menu-reservasi-841">
                     Reservasi
                 </a>
                 <a href="kelompok3.php?hal=member" class="dropdown-item-kelompok-3">

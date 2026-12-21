@@ -40,8 +40,8 @@ $(document).ready(function () {
             "error : " + xhr.status + ": " + xhr.statusText,
           );
         }
-        return false;
       },
     );
+    return false;
   });
 });

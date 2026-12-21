@@ -232,6 +232,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
         <?php include __DIR__ . '/includes/footer_kelompok_3.php'; ?>
         <script type="text/javascript" src="jquery.js"></script>
         <script src="js/ajax_831.js"></script>
+        <script src="js/ajax_841.js"></script>
     </footer>
 </body>
 

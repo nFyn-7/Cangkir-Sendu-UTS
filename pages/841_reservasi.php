@@ -29,14 +29,14 @@
                 </div>
                 <div class="form-group-kelompok-3">
                     <label for="detail_841" class="form-label-kelompok-3">Detail Tambahan</label>
-                    <textarea id="detail" name="detail_841" rows="4" class="form-input-kelompok-3"></textarea>
+                    <textarea id="detail_841" name="detail_841" rows="4" class="form-input-kelompok-3"></textarea>
                 </div>
                 <button type="submit" name="submit_reservasi_841"
                     class="button-kelompok-3 button-dark-kelompok-3 section-action-kelompok-3"
                     style="width: 100%; margin-top: 10px;">
                     Konfirmasi Reservasi
                 </button>
-                <button type="button" id="hapus_output_831" class="button-kelompok-3 button-light-kelompok-3"
+                <button type="button" id="hapus_output_841" class="button-kelompok-3 button-light-kelompok-3"
                     style="width: 100%; margin-top: 10px;">
                     Hapus Hasil
                 </button>

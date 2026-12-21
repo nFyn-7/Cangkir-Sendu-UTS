@@ -8,7 +8,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['submit_reservasi_841']
     $detail_841 = htmlspecialchars($_POST['detail_841']);
 
     echo '<div class="card-wide-kelompok-3 card-kelompok-3 result-container-kelompok-3">';
-    echo '<div class="hasil-pesanan-831">';
+    echo '<div class="hasil-pesanan-841">';
     echo '<h3 class="section-title-kelompok-3" style="margin-bottom: 15px;">Ringkasan Reservasi Anda</h3>';
 
     echo '<div class="result-grid-kelompok-3">';

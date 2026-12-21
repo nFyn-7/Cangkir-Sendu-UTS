@@ -630,3 +630,10 @@ ul {
     color: var(--primary-dark);
     margin-bottom: 15px;
 }
+
+/* Hasil Pendaftaran Member NIM 838 */
+.hasil-aktif-838 {
+    margin-top: 20px;
+    border-left: 5px solid var(--primary-dark);
+    background-color: var(--card-bg);
+}

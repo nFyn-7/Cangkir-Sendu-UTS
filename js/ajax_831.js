@@ -1,7 +1,7 @@
 $(document).ready(function () {
   // MEMANGGIL FORM PEMBELIAN MENGGUNAKAN LOAD
   $(".menu-beli-831").click(function () {
-    $("#main-container-kelompok-3").load(
+    $("#content-layout-kelompok-3").load(
       "kelompok3.php?hal=beli #content-layout-kelompok-3 > *",
       function (responseTxt, statusTxt, xhr) {
         if (statusTxt == "success") {
@@ -48,7 +48,7 @@ $(document).ready(function () {
         }
 
         if (statusTxt == "error") {
-          $("#main-container-kelompok-3").html(
+          $("#content-layout-kelompok-3").html(
             "Error: " + xhr.status + ": " + xhr.statusText,
           );
         }

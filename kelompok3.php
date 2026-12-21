@@ -233,6 +233,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
         <script type="text/javascript" src="jquery.js"></script>
         <script src="js/ajax_831.js"></script>
         <script src="js/ajax_841.js"></script>
+        <script src="js/ajax_838.js"></script>
     </footer>
 </body>
 

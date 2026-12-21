@@ -53,11 +53,4 @@ $(document).ready(function () {
 
     return false;
   });
-
-  // FORM MEMBER 838
-  $(".menu-member-838").click(function () {
-    $("#main-container-kelompok-3").load("pages/838_member.php");
-
-    return false;
-  });
 });

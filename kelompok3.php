@@ -75,7 +75,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
                                     Pesan Kopi
                                 </a>
                                 <a href="kelompok3.php?hal=reservasi"
-                                    class="button-kelompok-3 button-outline-light-kelompok-3">Reservasi</a>
+                                    class="button-kelompok-3 button-outline-light-kelompok-3 menu-reservasi-841">Reservasi</a>
                             </div>
                         </section>
 

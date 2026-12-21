@@ -23,7 +23,9 @@ $(document).ready(function () {
               data_831,
               function (responseTxt, statusTxt, xhr) {
                 if (statusTxt == "success") {
-                  $("#output831 .hasil-pesanan-831").addClass("hasil-aktif-831");
+                  $("#output831 .hasil-pesanan-831").addClass(
+                    "hasil-aktif-831",
+                  );
                 }
 
                 if (statusTxt == "error") {

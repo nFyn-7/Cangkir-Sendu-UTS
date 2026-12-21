@@ -1,10 +1,12 @@
 $(document).ready(function () {
   // MEMANGGIL FORM MEMBER MENGGUNAKAN LOAD
   $(".menu-member-838").click(function () {
-    $("#main-container-kelompok-3").load(
-      "pages/838_member.php",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php?hal=member #content-layout-kelompok-3 > *",
       function (responseTxt, statusTxt, xhr) {
         if (statusTxt == "success") {
+          window.location.hash = "";
+          $("html, body").scrollTop(0);
           // EVENT SUBMIT FORM
           $("#form_member_838").submit(function () {
             // MENGAMBIL DATA FORM

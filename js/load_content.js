@@ -1,8 +1,8 @@
 $(document).ready(function () {
   // BERANDA
   $(".menu-beranda-3").click(function () {
-    $("#main-container-kelompok-3").load(
-      "kelompok3.php #main-container-kelompok-3 > *",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php #content-layout-kelompok-3 > *",
       function () {
         window.location.hash = "hero";
       },
@@ -13,8 +13,8 @@ $(document).ready(function () {
 
   // MENU
   $(".menu-menu-3").click(function () {
-    $("#main-container-kelompok-3").load(
-      "kelompok3.php #main-container-kelompok-3 > *",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php #content-layout-kelompok-3 > *",
       function () {
         window.location.hash = "menu";
       },
@@ -25,8 +25,8 @@ $(document).ready(function () {
 
   // JAM OPERASIONAL
   $(".menu-jam-3").click(function () {
-    $("#main-container-kelompok-3").load(
-      "kelompok3.php #main-container-kelompok-3 > *",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php #content-layout-kelompok-3 > *",
       function () {
         window.location.hash = "jam-operasional";
       },
@@ -37,8 +37,8 @@ $(document).ready(function () {
 
   // MEMBER BERANDA
   $(".menu-member-home-3").click(function () {
-    $("#main-container-kelompok-3").load(
-      "kelompok3.php #main-container-kelompok-3 > *",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php #content-layout-kelompok-3 > *",
       function () {
         window.location.hash = "member";
       },
@@ -49,7 +49,12 @@ $(document).ready(function () {
 
   // GALLERY
   $(".menu-gallery-3").click(function () {
-    $("#main-container-kelompok-3").load("pages/gallery_kelompok_3.php");
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php?hal=gallery #content-layout-kelompok-3 > *",
+      function () {
+        window.location.hash = "";
+      },
+    );
 
     return false;
   });

@@ -2,9 +2,11 @@ $(document).ready(function () {
   // MEMANGGIL FORM PEMBELIAN MENGGUNAKAN LOAD
   $(".menu-beli-831").click(function () {
     $("#main-container-kelompok-3").load(
-      "pages/831_beli.php",
+      "kelompok3.php?hal=beli #content-layout-kelompok-3 > *",
       function (responseTxt, statusTxt, xhr) {
         if (statusTxt == "success") {
+          window.location.hash = "";
+          $("html, body").scrollTop(0);
           // EVENT SUBMIT FORM
           $("#form_beli_831").submit(function () {
             // MENGAMBIL DATA FORM

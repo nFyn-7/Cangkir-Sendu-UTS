@@ -26,7 +26,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
     <header class="header-kelompok-3"> <?php include __DIR__ . '/includes/header_kelompok_3.php'; ?> </header>
 
     <div class="container-sm container-kelompok-3">
-        <div class="row g-3">
+        <div class="row g-3" id="content-layout-kelompok-3">
 
             <?php if ($tampil_sidebar_kelompok_3): ?>
                 <aside
@@ -231,6 +231,7 @@ $tampil_sidebar_kelompok_3 = $halaman_kelompok_3 === null
     <footer>
         <?php include __DIR__ . '/includes/footer_kelompok_3.php'; ?>
         <script type="text/javascript" src="jquery.js"></script>
+        <script src="js/load_content.js"></script>
         <script src="js/ajax_831.js"></script>
         <script src="js/ajax_841.js"></script>
         <script src="js/ajax_838.js"></script>

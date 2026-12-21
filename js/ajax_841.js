@@ -1,10 +1,12 @@
 $(document).ready(function () {
   // MEMANGGIL FORM RESERVASI MENGGUNAKAN LOAD
   $(".menu-reservasi-841").click(function () {
-    $("#main-container-kelompok-3").load(
-      "pages/841_reservasi.php",
+    $("#content-layout-kelompok-3").load(
+      "kelompok3.php?hal=reservasi #content-layout-kelompok-3 > *",
       function (responseTxt, statusTxt, xhr) {
         if (statusTxt == "success") {
+          window.location.hash = "";
+          $("html, body").scrollTop(0);
           // EVENT SUBMIT FORM
           $("#form_reservasi_841").submit(function () {
             // MENGAMBIL DATA FORM

@@ -7,8 +7,11 @@ $(document).ready(function () {
         if (statusTxt == "success") {
           window.location.hash = "";
           $("html, body").scrollTop(0);
+
           // EVENT SUBMIT FORM
-          $("#form_beli_831").submit(function () {
+          $("#form_beli_831").submit(function (e) {
+            e.preventDefault();
+
             // MENGAMBIL DATA FORM
             var data_831 = {
               nama_831: $("#nama_831").val(),
@@ -28,6 +31,8 @@ $(document).ready(function () {
                   $("#output831 .hasil-pesanan-831").addClass(
                     "hasil-aktif-831",
                   );
+
+                  $("#form_beli_831")[0].reset();
                 }
 
                 if (statusTxt == "error") {
